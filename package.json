@@ -1,0 +1,29 @@
+{
+  "name": "universal-voice-bot",
+  "version": "1.0.0",
+  "description": "Lightweight secure Node.js backend for Deepgram real-time Voice AI",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "deploy:railway": "npx railway up",
+    "deploy:vercel": "npx vercel --prod"
+  },
+  "keywords": [
+    "deepgram",
+    "voice-ai",
+    "express",
+    "realtime",
+    "websocket"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@deepgram/sdk": "^3.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.0",
+    "ws": "^8.18.0"
+  }
+}

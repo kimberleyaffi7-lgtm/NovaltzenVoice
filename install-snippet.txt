@@ -1,0 +1,23 @@
+================================================================================
+UNIVERSAL VOICE AI BOT - 1-LINE EMBED CODE & INSTALLATION SNIPPET
+================================================================================
+
+Paste the following single script tag into the HTML head (<head>) or body (<body>) 
+of ANY website (WordPress, React, Next.js, Vue, Shopify, Webflow, or static HTML):
+
+<script src="https://YOUR-BACKEND-DOMAIN.com/voice-widget.js" defer></script>
+
+--------------------------------------------------------------------------------
+OPTIONAL EXPLICIT HTML CUSTOM ELEMENT (Zero config required if omitted):
+
+If you wish to explicitly position or render the Web Component, place:
+
+<voice-ai-bot></voice-ai-bot>
+
+--------------------------------------------------------------------------------
+FEATURES & BENEFITS:
+- ZERO Frontend Configuration required.
+- 100% Shadow DOM style isolation (no CSS leaks or conflicts with host themes).
+- Master DEEPGRAM_API_KEY remains completely secure on the backend server.
+- Supports Web Audio API real-time microphone streaming & AI audio playback.
+================================================================================

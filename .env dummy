@@ -1,0 +1,10 @@
+# Deepgram Master API Key (Keep secure on backend, NEVER commit or expose to frontend)
+DEEPGRAM_API_KEY=6b33346aa65ab874hrdfdhngoerur208trnjgnv
+
+# Custom LLM Provider Settings for api.hcnsec.cn
+LLM_BASE_URL=Dummy
+LLM_API_KEY=sk-ldkjfoierjiogjhoigjetphjrtngoerngjeorngoer
+
+# Server Configuration
+PORT=3000
+NODE_ENV=development
